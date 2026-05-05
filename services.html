@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mercy's Closet & Scents - Our Services</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-content">
+            <img src="assets/mj_logo.png" alt="MJ Tech" class="mj-logo" onerror="this.style.display='none'">
+            <h1 class="header-title">Mercy's Closet & Scents</h1>
+            <a href="tel:0765427023" class="header-contact">
+                <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.57.57a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1.02l-2.2 2.2z"/></svg>
+                0765427023
+            </a>
+            <div class="header-subtitle">Your Style, Your Essence</div>
+        </div>
+    </header>
+
+    <nav class="nav">
+        <ul class="nav-list">
+            <li class="nav-item">
+                <a href="index.html" class="nav-link">
+                    <svg viewBox="0 0 24 24"><path d="M16 6l2.29 2.29-4.88 4.88-4-4L2 16.59 3.41 18l6-6 4 4 6.3-6.29L22 12V6z"/></svg>
+                    Trending
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="services.html" class="nav-link active">
+                    <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                    Services
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="about.html" class="nav-link">
+                    <svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                    Creator
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="admin.html" class="nav-link">
+                    <svg viewBox="0 0 24 24"><path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58a.49.49 0 00.12-.61l-1.92-3.32a.49.49 0 00-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54a.484.484 0 00-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21 0 .47.12.61l2.03 1.58c-.05.3-.07.62-.07.94s.02.64.07.94l-2.03 1.58a.49.49 0 00-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6A3.6 3.6 0 1115.6 12 3.6 3.6 0 0112 15.6z"/></svg>
+                    Admin
+                    <span id="adminBadge" class="badge hidden"></span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <main class="main">
+        <h2 class="page-title">Our Services</h2>
+        <div class="services-list">
+            <div class="service-card" onclick="openOrderModal('Custom Tailoring')">
+                <div class="service-title">Custom Tailoring</div>
+                <div class="service-desc">Professional tailoring services to fit your perfect style</div>
+            </div>
+            <div class="service-card" onclick="openOrderModal('Perfume Collection')">
+                <div class="service-title">Perfume Collection</div>
+                <div class="service-desc">Exclusive fragrances for every occasion</div>
+            </div>
+            <div class="service-card" onclick="openOrderModal('Personal Styling')">
+                <div class="service-title">Personal Styling</div>
+                <div class="service-desc">Expert fashion advice tailored to your taste</div>
+            </div>
+            <div class="service-card" onclick="openOrderModal('Oils & Lotions')">
+                <div class="service-title">Oils & Lotions</div>
+                <div class="service-desc">Premium body oils and lotions for healthy skin</div>
+            </div>
+            <div class="service-card" onclick="openOrderModal('Make Up')">
+                <div class="service-title">Make Up</div>
+                <div class="service-desc">Professional makeup for any occasion</div>
+            </div>
+            <div class="service-card" onclick="openOrderModal('Manicure')">
+                <div class="service-title">Manicure</div>
+                <div class="service-desc">Elegant nail care and hand treatments</div>
+            </div>
+            <div class="service-card" onclick="openOrderModal('Classic Dresses & Fashions')">
+                <div class="service-title">Classic Dresses & Fashions</div>
+                <div class="service-desc">Elegant dresses and trendy fashion for every occasion</div>
+            </div>
+            <div class="service-card" onclick="openOrderModal('Gift Wrapping')">
+                <div class="service-title">Gift Wrapping</div>
+                <div class="service-desc">Beautiful packaging for special occasions</div>
+            </div>
+            <div class="service-card" onclick="openOrderModal('Easy Returns')">
+                <div class="service-title">Easy Returns</div>
+                <div class="service-desc">Hassle-free return policy within 7 days</div>
+            </div>
+        </div>
+    </main>
+
+    <div id="orderModal" class="modal-overlay">
+        <div class="modal">
+            <h3 class="modal-title">Place Your Order</h3>
+            <div class="form-group">
+                <label>Your Name</label>
+                <input type="text" id="etOrderName" placeholder="Enter your name" inputmode="text">
+            </div>
+            <div class="form-group">
+                <label>Contact Number</label>
+                <input type="tel" id="etOrderContact" placeholder="Enter phone number" inputmode="tel">
+            </div>
+            <div class="form-group">
+                <label>Item Name</label>
+                <input type="text" id="etOrderItem" placeholder="Item name" inputmode="text">
+            </div>
+            <button id="btnSubmitOrder" class="btn-submit">Submit Order</button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        &copy; 2026 Mercy's Closet & Scents. Built by MJ Tech Services.
+    </footer>
+
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-database-compat.js"></script>
+    <script src="js/config.js"></script>
+    <script>
+        const app = firebase.initializeApp(FIREBASE_CONFIG);
+    </script>
+    <script src="js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            initOrderModal();
+
+            const ordersRef = firebase.database().ref('orders');
+            ordersRef.orderByChild('isRead').equalTo(false).on('value', (snapshot) => {
+                updateBadge(snapshot.numChildren());
+            });
+        });
+    </script>
+</body>
+</html>

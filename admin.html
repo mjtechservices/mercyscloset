@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mercy's Closet & Scents - Admin</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-content">
+            <img src="assets/mj_logo.png" alt="MJ Tech" class="mj-logo" onerror="this.style.display='none'">
+            <h1 class="header-title">Mercy's Closet & Scents</h1>
+            <a href="tel:0765427023" class="header-contact">
+                <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.57.57a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1.02l-2.2 2.2z"/></svg>
+                0765427023
+            </a>
+            <div class="header-subtitle">Your Style, Your Essence</div>
+        </div>
+    </header>
+
+    <nav class="nav">
+        <ul class="nav-list">
+            <li class="nav-item">
+                <a href="index.html" class="nav-link">
+                    <svg viewBox="0 0 24 24"><path d="M16 6l2.29 2.29-4.88 4.88-4-4L2 16.59 3.41 18l6-6 4 4 6.3-6.29L22 12V6z"/></svg>
+                    Trending
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="services.html" class="nav-link">
+                    <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                    Services
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="about.html" class="nav-link">
+                    <svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                    Creator
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="admin.html" class="nav-link active">
+                    <svg viewBox="0 0 24 24"><path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58a.49.49 0 00.12-.61l-1.92-3.32a.49.49 0 00-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54a.484.484 0 00-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21 0 .47.12.61l2.03 1.58c-.05.3-.07.62-.07.94s.02.64.07.94l-2.03 1.58a.49.49 0 00-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6A3.6 3.6 0 1115.6 12 3.6 3.6 0 0112 15.6z"/></svg>
+                    Admin
+                    <span id="adminBadge" class="badge hidden"></span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <main class="main">
+        <div id="adminLogin" class="admin-login">
+            <h2>Admin Access</h2>
+            <form id="adminLoginForm">
+                <div class="form-group">
+                    <label>Enter Access Code</label>
+                    <input type="password" id="etAccessCode" placeholder="Access code" required>
+                </div>
+                <button type="submit" class="btn-submit" id="btnVerify">Verify</button>
+            </form>
+        </div>
+
+        <div id="adminDashboard" class="admin-dashboard">
+            <h2 class="page-title">Admin Dashboard</h2>
+
+            <div class="admin-tabs">
+                <button class="admin-tab active" data-tab="ordersPanel" onclick="switchAdminTab('ordersPanel')">Orders</button>
+                <button class="admin-tab" data-tab="uploadPanel" onclick="switchAdminTab('uploadPanel')">Upload Product</button>
+                <button class="admin-tab" data-tab="managePanel" onclick="switchAdminTab('managePanel')">Manage Products</button>
+            </div>
+
+            <div id="ordersPanel" class="admin-panel active">
+                <div id="ordersList" class="orders-list"></div>
+                <div id="ordersSpinner" class="spinner"></div>
+                <div id="ordersEmpty" class="empty-state" style="display:none;">No orders yet</div>
+            </div>
+
+            <div id="uploadPanel" class="admin-panel">
+                <div class="upload-form">
+                    <div class="image-preview" id="imagePreview" onclick="document.getElementById('imageInput').click()">
+                        <div class="placeholder">Click to select an image</div>
+                    </div>
+                    <input type="file" id="imageInput" accept="image/*" style="display:none;">
+                    <button class="btn-pick-image" id="btnPickImage">Choose Image</button>
+                    <div class="form-group">
+                        <label>Product Name</label>
+                        <input type="text" id="etProductName" placeholder="Product name">
+                    </div>
+                    <div class="form-group">
+                        <label>Price (UGX)</label>
+                        <input type="text" id="etProductPrice" placeholder="Price" inputmode="numeric">
+                    </div>
+                    <div id="uploadProgress" class="progress-bar">
+                        <div class="progress-bar-fill"></div>
+                    </div>
+                    <button class="btn-upload" id="btnUpload">Upload Product</button>
+                    <button class="btn-manage" id="btnManageProducts">Manage Products</button>
+                </div>
+            </div>
+
+            <div id="managePanel" class="admin-panel">
+                <h3 style="margin-bottom:8px;color:var(--primary);">Manage Products</h3>
+                <p style="color:var(--text-secondary);font-size:0.85rem;margin-bottom:16px;">Tap the Delete button to remove a product</p>
+                <div id="manageProductsList" class="manage-products-list"></div>
+                <div id="manageSpinner" class="spinner"></div>
+                <div id="manageEmpty" class="empty-state" style="display:none;">No products available</div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        &copy; 2026 Mercy's Closet & Scents. Built by MJ Tech Services.
+    </footer>
+
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-database-compat.js"></script>
+    <script src="js/config.js"></script>
+    <script>
+        const app = firebase.initializeApp(FIREBASE_CONFIG);
+    </script>
+    <script src="js/main.js"></script>
+    <script src="js/orders.js"></script>
+    <script src="js/admin.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            initAdmin();
+
+            const ordersRef = firebase.database().ref('orders');
+            ordersRef.orderByChild('isRead').equalTo(false).on('value', (snapshot) => {
+                updateBadge(snapshot.numChildren());
+            });
+        });
+    </script>
+</body>
+</html>
